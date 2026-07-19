@@ -1,0 +1,34 @@
+/* @media screen and (max-width:1200px) {
+.left-content img{ 
+    margin-top: 0px;
+    padding-top: 0px;
+    height: auto;
+    width: 100%;
+    object-fit: cover;
+   border-top-right-radius: 12px;
+   border-bottom-left-radius: 0px;
+}
+.all-content{
+    height: auto;
+}
+.right-content{
+    padding: 20px;
+}
+.nav-left{
+   flex-direction: column;
+   justify-self: start;
+}
+.hide{
+    display: block;
+    margin-left: 10px;
+}
+.nav-item-icon:hover .oran,
+.nav-item-icon:hover .hide{
+    color: #F54A00;
+}
+}
+@media screen and (max-width:770px) {
+
+}
+ */
+

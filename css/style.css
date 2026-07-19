@@ -1,0 +1,215 @@
+
+*{
+     text-decoration: none;
+}
+.nav-pills .nav-link.active, .nav-pills .show>.nav-link {
+    background-color: white;
+    color: #F54A00;
+    border-bottom: #F54A00 1px solid;
+    border-radius: 0px;
+}
+.nav-pills .nav-link, .nav-pills .show>.nav-link {
+    color: rgba(0, 0, 0, 0.616); 
+}
+.nav-left{
+    display: flex;
+    gap: 16px;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar{
+    z-index: 9999;
+}
+
+ .nav-head h2{
+    font-size: 24px; 
+     color: black;
+     margin-bottom: 1px;
+   
+ }
+ .nav-head p{
+    font-size: 12px;
+     color: #957282;
+ }
+.nav-img img{
+ width:45px;
+    height:45px;
+border-radius: 12px;
+}
+.nav-item-icon{
+    color: #8d8d8d;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 6px;
+    transition: .3s;
+}
+.nav-item-icon:hover{
+     color: #364153;
+    cursor: pointer;
+    background-color: #eee;
+}
+.btn-perp{
+    background-color: #6A31FB;
+    transition: 0.2s;
+    border-radius: 14px;
+    font-weight: 600;
+}
+.btn-perp:hover{
+    background-color: #510cff;
+    transform: translateY(-3px);
+     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.hide{
+    display: none;
+}
+.perp{
+   color: #6A31FB;
+}
+.circle{
+    margin-top: 2px;
+    width: 45px;
+    height: 45px;
+    background-color: #6A31FB;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.content{
+    background-color: #F8FAFC;
+}
+.box-content{
+    margin-top: 20px;
+    background-color: #FFFFFF;
+    height: 75px;
+    border: 2px solid rgb(218, 218, 218);
+    border-radius: 12px;
+    transition: 0.3s ease-in-out;
+}
+.box-content:hover{
+     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+.star{
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    border-radius: 12px;
+}
+.textContent h2,.textContent h3{
+    margin-left: 10px;
+   font-size: 15px;
+}
+.yellow{
+    background-color: #FF8000;
+}
+.blue{
+    background-color: #1E6DFF;
+}
+.red{
+    background-color: #EE0028;
+}
+.fav{
+    border-radius: 12px;
+    width: 100%;
+    height: auto;
+    border: 1px solid rgb(214, 214, 214);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    background-color: white;
+}
+.bink{
+    background-color: #FFF7ED;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    width: 100%;
+    padding: 10px;
+    border-bottom: 1px solid rgb(204, 204, 204);
+}
+.gray{
+    background-color: #F3F4F6;
+}
+.stars{
+    font-size: 25px;
+     width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    align-items: center;
+    color: #D1D5DC;
+    border-radius: 12px;
+}
+.cerc{
+    background-color: #2A79FF;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+}
+.btn-add{
+    background-color: rgb(231, 231, 231);
+}
+.btn-add:hover{
+    background-color: rgb(216, 216, 216);
+}
+.end-box{
+    border-bottom-left-radius: 6px;
+    border-bottom-right-radius: 6px;
+    background-color: #FAFBFC;
+    padding: 20px;
+    border-top: 1px solid #F3F4F6;
+}
+.card:hover{
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+.fa-trash:hover ,.fa-regular:hover{
+color: #EE0028;
+}
+ 
+.card2{
+   background-color: #f8f8f8; 
+}
+.card2:hover{
+   background-color:#FFFBEB; 
+   cursor: pointer;
+}
+.profile-avatar{
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg,#6366f1,#8b5cf6);
+    color: #fff;
+    font-size: 28px;
+    font-weight: bold;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 8px 20px rgba(99,102,241,.25);
+    margin-bottom: 15px;
+}
+.action-icon{
+    width: 40px;
+    height: 40px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all .3s ease;
+    background-color: #e4e4e4;
+}
+
+.card2:hover .phone-icon{
+    background-color: #dbeafe;
+    color: #2563eb !important;
+}
